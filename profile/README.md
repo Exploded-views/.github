@@ -9,8 +9,7 @@ An exploded view is the drawing in the back of a service manual. Each part of an
 | Project | What it is |
 |---|---|
 | [crewkit](https://github.com/Exploded-views/crewkit) | The toolkit for running a crew of agents: an installer for pinned, checksum-verified tools, plus Claude Code plugins for agent practice and memory notices. |
-| [crewkit-app](https://github.com/Exploded-views/crewkit-app) | An app for working with crewkit crews. Being redesigned as an API-first web app. |
-| [yo-human](https://github.com/Exploded-views/yo-human) | The one way agents reach their human: notify, ask and escalate over ntfy, Bark and PagerDuty. Early releases for macOS and Linux. |
+| [yo-human](https://github.com/Exploded-views/yo-human) | The one way agents reach their human: notify, ask and escalate over ntfy, Bark and PagerDuty. Early releases for macOS and Linux ([latest release](https://github.com/Exploded-views/yo-human/releases/latest)). |
 | [bitc](https://github.com/Exploded-views/bitc) | Runs heavy commands (builds, test suites) on cloud providers under a spend cap, with local slot gating as the fallback. Built for machines that several agents share. |
 | [claude-utils](https://github.com/Exploded-views/claude-utils) | A fork of [MarimerLLC/claude-utils](https://github.com/MarimerLLC/claude-utils). It adds encryption and multi-repo routing to `claude-memsync`, which syncs Claude Code memory folders across machines through git. |
 | [herdr](https://github.com/Exploded-views/herdr) | An unofficial stopgap fork of [herdr](https://github.com/herdrdev/herdr) that adds per-pane input access control. Not affiliated with herdr's maintainers; it goes away when upstream ships an equivalent. |
